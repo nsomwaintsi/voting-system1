@@ -1,0 +1,59 @@
+
+.Home{
+    padding: 0rem;
+    /* background-color: rgba(223, 223, 226, 0.529); */
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+}
+.Home-content{
+    /* border:1px solid blue; */
+    border-radius: 0.1rem;
+    margin: 0rem auto;
+    padding: 0rem;
+    background-color: black;
+    width: 100%;
+    
+}
+.Home-content img{
+    width: 100%;
+    height: 100%;
+}
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5); /* Dim image to make text pop */
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 80%;
+}
+
+.hero-overlay h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-overlay p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
